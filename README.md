@@ -2,11 +2,11 @@
 
 [최신 버전 내려받기](https://github.com/Jong-Yu/llm-wiki-releases/releases/latest) · [소스 코드와 상세 안내](https://github.com/Jong-Yu/llm-wiki)
 
-Windows x64용 무설치(포터블) 앱을 배포합니다. 현재 버전은 **0.11.0**입니다. Mac과 Linux용 앱은 공개하지 않습니다.
+Windows x64용 무설치(포터블) 앱을 배포합니다. 현재 버전은 **0.12.0**입니다. Mac과 Linux용 앱은 공개하지 않습니다.
 
 ## 설치
 
-1. [최신 버전](https://github.com/Jong-Yu/llm-wiki-releases/releases/latest)에서 `LLM-Wiki-0.11.0-windows-x64-portable.zip`을 내려받습니다. 더 새로운 버전이 나왔다면 숫자만 다른 같은 이름의 ZIP을 받습니다.
+1. [최신 버전](https://github.com/Jong-Yu/llm-wiki-releases/releases/latest)에서 `LLM-Wiki-0.12.0-windows-x64-portable.zip`을 내려받습니다. 더 새로운 버전이 나왔다면 숫자만 다른 같은 이름의 ZIP을 받습니다.
 2. ZIP **전체**를 새 폴더에 풉니다.
 3. 폴더 안의 `LLM Wiki.exe`를 실행합니다.
 
